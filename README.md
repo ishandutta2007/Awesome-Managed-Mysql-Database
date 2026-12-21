@@ -1,6 +1,15 @@
-# Awesome-Managed-Mysql-Database
+![Awesome Managed MySQL Database](assets/banner.svg)
 
-## Top Managed MySQL Database Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Managed-Mysql-Database/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Managed-Mysql-Database?style=social" alt="GitHub stars" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🐬 Awesome-Managed-Mysql-Database
+
+## 🚀 Top Managed MySQL Database Ecosystem
 
 
 
@@ -28,105 +37,61 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global Cloud Database & DBaaS market is estimated at **$28.5B–$42.9B in 2026** (within a broader managed database services market of **$39.5B–$50.2B**), growing at ~16%–21% CAGR. The sector exhibits a **dual structure**: **highly concentrated** at the infrastructure layer among top hyperscalers (AWS, Microsoft Azure, Google Cloud, and Oracle), yet **moderately fragmented** across specialized multi-cloud, distributed SQL, and developer-focused vendors (such as PlanetScale, Aiven, PingCAP, DigitalOcean, and ScaleGrid).
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
 
+| Product | Description | Starting Pricing | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon RDS for MySQL](https://aws.amazon.com/rds/mysql/pricing/)** | Managed MySQL on AWS with Multi-AZ (1 or 2 readable standbys), Reserved Instances, and Database Savings Plans. | From **~$12–$15/month** (`db.t4g.micro` / `db.t3.micro` on-demand) + **$0.115/GB-month** storage | **12-Month Free Tier**: 750 hrs/mo of `db.t3.micro` or `db.t4g.micro`, **20 GB** SSD storage, **20 GB** backup storage (Single-AZ) | **Amazon**: ~$638B+ annual revenue (AWS >$100B ARR) |
+| **[Google Cloud SQL for MySQL](https://cloud.google.com/sql/mysql/pricing)** | Managed MySQL on GCP with straightforward per-instance pricing and committed-use discounts. | From **$9.37/month** (`1 vCPU, 614 MB RAM, 10 GB` test instance, us-central1) | **90-Day Free Trial**: **$300** in free cloud credits for new accounts (no Always Free tier for Cloud SQL) | **Alphabet (Google)**: ~$350B+ annual revenue |
+| **[Azure Database for MySQL](https://azure.microsoft.com/en-us/products/mysql/)** | Managed MySQL on Azure with burstable compute, flexible server sizing, and hourly billing. | From **¥0.0723/hour** (~$0.01/hr, Basic `1 vCore, 1 GB`) + **¥0.8100/GB-month** storage | **12-Month Free Tier**: 750 hrs/mo of `B1MS` (`1 vCore, 2 GiB RAM`), **32 GB** storage, **32 GB** backup storage | **Microsoft**: ~$245B+ annual revenue |
+| **[Oracle MySQL Database Service (HeatWave)](https://www.oracle.com/mysql/)** | 100% MySQL Enterprise Edition cloud service with integrated HeatWave in-memory query accelerator. | From **$41.37/core/month** (Standard memory) + **$0.040/GB-month** storage | **Always Free**: 1 standalone MySQL HeatWave instance, **50 GB** storage, **50 GB** backup + **$300** 30-day trial credits | **Oracle**: ~$57B+ annual revenue |
+| **[DigitalOcean Managed MySQL](https://docs.digitalocean.com/products/databases/mysql/details/pricing/)** | Simple, developer-friendly managed MySQL with automatic failover and zero-cost internal bandwidth. | From **$15.00/month** (Standard single-node, `1 GiB RAM`); HA from **$30.00/month** (`2 GiB RAM`) | **60-Day Free Trial**: Up to **$200** in promotional credits for new accounts (no permanent free tier for Managed MySQL) | **DigitalOcean**: ~$780M+ annual revenue (~$3.5B market cap) |
+| **[Aiven for MySQL](https://aiven.io/mysql)** | Multi-cloud managed MySQL with included networking, seamless upgrades, and PITR. | From **$5/month** (Developer tier); Startup tier from **$99/month** (`$0.14/hr`, 1 dedicated VM) | **30-Day Free Trial**: **$300** in trial credits for new accounts (MySQL free tier retired) | **Aiven**: $100M+ ARR / **$3B** valuation |
+| **[TiDB Cloud Premium](https://www.pingcap.com/tidb-cloud/)** | MySQL-compatible distributed SQL with horizontal scalability and HTAP. | From **$0.36/RCU/month** + **$0.20/GiB-month** row storage (Dedicated/Premium); Serverless pay-as-you-go | **Always Free (TiDB Cloud Starter)**: Up to **25 GB** row storage, **25 GB** column storage, and monthly Request Units (RUs) | **PingCAP**: ~$50M–$250M est. ARR / **$3B+** valuation |
+| **[PlanetScale](https://planetscale.com/pricing)** | Fully-managed Vitess (MySQL-compatible) with horizontal sharding and Data Branching®. | From **$39/month** (PS-10 Vitess cluster, 1 primary + 2 replicas, 10 GB storage); Postgres from **$5/month** | **No free tier or trial**: Free Hobby tier retired in April 2024; requires paid subscription starting at **$39/mo** (Vitess) or **$5/mo** (Postgres) | **PlanetScale**: ~$10M–$15M est. ARR ($105M raised) |
+| **[ScaleGrid for MySQL](https://scalegrid.io/)** | Fully managed dedicated MySQL hosting with full SSH & superuser access across 6 clouds. | From **$23/month** (all-inclusive: network, disk, backups, no data transfer charges) | **7-Day Free Trial**: Full platform access with no credit card required (Dedicated or BYOC) | **ScaleGrid**: ~$2.2M est. ARR (privately held) |
 
 
-## SaaS/Hosted Platforms
 
+## 🛠️ Open-Source GitHub Projects
 
+- **[TiDB (`pingcap/tidb`)](https://github.com/pingcap/tidb)** [![GitHub Repo stars](https://img.shields.io/github/stars/pingcap/tidb?style=social&color=white)](https://github.com/pingcap/tidb/stargazers)  
+  **Open-source distributed SQL database** with MySQL protocol compatibility, horizontal scalability, and HTAP (Hybrid Transactional/Analytical Processing) capabilities. **Best for**: teams needing cloud-native horizontal scaling and real-time analytics with MySQL compatibility.
 
-- **[Oracle MySQL Database Service (HeatWave)](https://www.oracle.com/mysql/)**  
+- **[Dolt (`dolthub/dolt`)](https://github.com/dolthub/dolt)** [![GitHub Repo stars](https://img.shields.io/github/stars/dolthub/dolt?style=social&color=white)](https://github.com/dolthub/dolt/stargazers)  
+  **SQL database with Git-like version control**—supports branching, merging, diffing, and cloning of both schema and data with full MySQL wire compatibility. **Best for**: teams wanting data versioning, auditability, and branch-based workflows.
 
-  **MySQL cloud service with integrated HeatWave query accelerator**—100% built on MySQL Enterprise Edition, managed by Oracle's MySQL engineering team . **Pricing**: Standard memory per physical core/month at **$41.37** (AMD Rome, 8GB/core)—compared to AWS RDS MySQL at **$127.22** (+208%), Azure at **$130.94** (+217%), and Google Cloud SQL at **$107.58** (+160%) . **High memory** at **$54.46** vs. AWS **$178.56** (+228%), Azure **$176.33** (+224%), and GCP **$140.17** (+157%) . **Storage**: **$0.040/GB-month** vs. AWS **$0.115** (+188%), Azure **$0.115** (+188%), and GCP **$0.170** (+325%) . **Backup**: **$0.040/GB-month** with free quota . **Best for**: OCI-centric teams wanting MySQL with HeatWave analytics at significantly lower list prices than hyperscaler MySQL offerings.
+- **[Vitess (`vitessio/vitess`)](https://github.com/vitessio/vitess)** [![GitHub Repo stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+  **Horizontal sharding for MySQL-compatible databases**—the engine behind PlanetScale. Provides zero-downtime resharding, connection pooling, and cloud-native orchestration on Kubernetes. **Best for**: teams needing massive MySQL horizontal scaling without a managed service.
 
+- **[MySQL Server (`mysql/mysql-server`)](https://github.com/mysql/mysql-server)** [![GitHub Repo stars](https://img.shields.io/github/stars/mysql/mysql-server?style=social&color=white)](https://github.com/mysql/mysql-server/stargazers)  
+  **The open-source relational database** beneath every managed service listed here—ACID-compliant, widely deployed, with InnoDB storage engine, replication, and partitioning. **Best for**: teams wanting full control over their MySQL deployment.
 
+- **[ProxySQL (`sysown/proxysql`)](https://github.com/sysown/proxysql)** [![GitHub Repo stars](https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white)](https://github.com/sysown/proxysql/stargazers)  
+  **High-performance, high-availability MySQL proxy**—handles read/write splitting, query caching, connection multiplexing, and zero-downtime failover. **Best for**: scaling read-heavy MySQL topologies and routing traffic across clusters.
 
-- **[PlanetScale](https://planetscale.com/pricing)**  
+- **[Percona Server for MySQL (`percona/percona-server`)](https://github.com/percona/percona-server)** [![GitHub Repo stars](https://img.shields.io/github/stars/percona/percona-server?style=social&color=white)](https://github.com/percona/percona-server/stargazers)  
+  **Free, open-source drop-in replacement for MySQL** with enhanced performance, diagnostics, and enterprise-grade features like thread pooling and audit logging. **Best for**: teams wanting MySQL compatibility with enhanced observability and performance.
 
-  **Fully-managed Vitess (MySQL-compatible), Neki (sharded Postgres preview), and Postgres databases**—Base plan is self-serve with 22 cluster sizes, sharding, branching, query insights, and network-attached or Metal storage . **Vitess Base**: **10 GB storage included**; additional storage at **$0.50/GB** (non-HA) or **$1.50/GB** (HA production branch with 1 primary + 2 replicas) . **Metal storage**: depends on selected NVMe drive size . **Development branches**: ~1,440 hours included (2× hours of current month) . **Horizontal sharding**: included on Vitess; Postgres horizontal sharding only in Neki . **Data Branching®**: included on Vitess only . **Free plan**: **no free plan**—all databases require a paid subscription starting with Base . **Single-node Postgres from $5/month**; **smallest Vitess cluster (PS-10, 1 primary + 2 replicas) at $39/month** on AWS us-east-1 . **Best for**: teams wanting MySQL-compatible sharding with branching workflows—accepting no free tier and network-attached or Metal storage trade-offs.
+- **[Oracle MySQL Operator for Kubernetes (`oracle/mysql-operator`)](https://github.com/oracle/mysql-operator)** [![GitHub Repo stars](https://img.shields.io/github/stars/oracle/mysql-operator?style=social&color=white)](https://github.com/oracle/mysql-operator/stargazers)  
+  **Official Kubernetes operator from Oracle** for managing MySQL InnoDB Cluster deployments (MySQL Server + MySQL Router + Group Replication). **Best for**: Kubernetes teams wanting official upstream MySQL HA automation.
 
-
-
-- **[Amazon RDS for MySQL](https://aws.amazon.com/rds/mysql/pricing/)**  
-
-  **Managed MySQL on AWS**—on-demand pricing with no upfront costs; **Reserved Instances** for 1- or 3-year discounts; **Database Savings Plans** for flexible commitment-based savings . **Multi-AZ deployments**: one standby instance for high availability, or **two readable standby instances** across three AZs for enhanced availability and read scaling . **T4g and T3 CPU credits**: unlimited mode—if average CPU utilization over a rolling 24-hour period exceeds the baseline, CPU credits are billed at **$0.075 per vCPU-hour** . **Billing granularity**: per-second with a **10-minute minimum** after billable status changes (create, start, modify) . **Best for**: AWS-native teams wanting fully managed MySQL with broad instance options and reserved-capacity discounts.
-
-
-
-- **[Google Cloud SQL for MySQL](https://cloud.google.com/sql/mysql/pricing)**  
-
-  **Managed MySQL on GCP**—example estimates (7×24, us-central1, no egress): **test instance (1 CPU, 614 MB, 10 GB)** at **$9.37/month**; **production HA (4 CPU, 24 GB, 60 GB storage, 80 GB backup, 3-year commitment)** at **$273.55/month**; **high-performance HA (32 CPU, 208 GB, 10,230 GB storage, 1,000 GB backup, 3-year commitment)** at **$5,532.26/month** . **Best for**: GCP-native teams wanting managed MySQL with straightforward per-instance pricing and committed-use discounts.
-
-
-
-- **[Azure Database for MySQL](https://azure.microsoft.com/en-us/products/mysql/)**  
-
-  **Managed MySQL on Azure**—**Burstable compute** pricing: Basic (1 vCore, 1 GB) at **¥0.0723/hour**; B1MS (1 vCore, 2 GB) at **¥0.1449/hour**; B2S (2 vCore, 4 GB) at **¥0.5796/hour**; B4ms (4 vCore, 16 GB) at **¥2.315/hour** . **Storage**: **¥0.8100/GB-month** including 3 IOPS/GB; additional IOPS at **¥0.3528/IOPS/month** above included IOPS . **Backup**: no additional charge up to **100% of provisioned storage**; additional at **¥0.5472/GB-month** (GRS doubles storage) . **Billing**: hourly, with partial hours billed as full hours—**a server created and deleted after 5 minutes is charged for one full hour** . **Best for**: Azure-native teams wanting flexible server sizing with predictable hourly compute rates.
-
-
-
-- **[Aiven for MySQL](https://aiven.io/mysql)**  
-
-  **Three tiers with clear upgrade paths**—**Startup from $99/month** ($0.14/hour): 1 dedicated VM, 2–96 CPU, 4–384 GB RAM, 80 GB–7.17 TB storage, **99.99% uptime SLA** . **Business from $260/month** ($0.36/hour): **2 dedicated VMs** with high availability . **Premium $390/month** ($0.53/hour): **3 dedicated VMs** with a second standby node . **All networking cost included**; **seamless upgrade/downgrade**; **one-click version upgrade**; **PITR**: 2 days on Startup, 14 days on Business, 30 days on Premium . **Best for**: teams wanting a managed MySQL plan with included networking, clear HA upgrade paths, and PITR—accepting higher entry price than DigitalOcean.
-
-
-
-- **[DigitalOcean Managed MySQL](https://docs.digitalocean.com/products/databases/mysql/details/pricing/)**  
-
-  **Standard Edition single-node from $15.00/month** (1 GiB RAM)—not highly available but with automatic failover; recommended for development and testing . **Standard Edition HA from $30.00/month** (2 GiB RAM/1 vCPU primary + matching standby) . **Read-only nodes from $15.00/month** . **Additional storage**: **$0.215/GiB-month** (Standard) . **Advanced Edition from $130.00/month** (8 GiB RAM/2 vCPU node) + storage at **$0.115/GiB-month**; can add two standby nodes . **Traffic to/from managed databases does not count against bandwidth** . **Rolling restrictions**: some accounts cannot create Standard clusters with >4 GiB RAM or add standby/read-only nodes . **Best for**: SMBs wanting the lowest entry price for managed MySQL—accepting single-node HA limitations and rolling plan restrictions.
-
-
-
-- **[TiDB Cloud Premium](https://www.pingcap.com/tidb-cloud/)**  
-
-  **MySQL-compatible distributed SQL**—**Request Capacity Unit (RCU) at $0.36/RCU/month**; **row-based storage $0.20/GiB-month**; **columnar storage $0.05/GiB-month** . **Backup storage**: **$0.02829/GB-month** . **Network egress**: **$0.1/GB** (public), **$0.02/GB** (private) . **Changefeed (TiCDC)**: **$0.1307/CCU/hour** . **Public preview pricing**—may change at GA; customers creating Premium instances during preview offered a Price Protection Plan . **Best for**: teams needing MySQL compatibility with horizontal scalability and HTAP—accepting preview pricing and RCU-based billing.
-
-
-
-- **[ScaleGrid for MySQL](https://scalegrid.io/)**  
-
-  **Fully managed dedicated hosting**—**from $23/month** for MySQL; priced by data size, replica sets, and cloud provider . **All-inclusive**: 100% of network, disk, machine, data transfer, log rotation, OS patching, and version upgrade costs included—**no data transfer charges** . **Up to 5 free backups** (scheduled and on-demand); additional backups for a fee . **Full SSH access** and **superuser admin access**—unlike most managed services . **Deploy on** AWS, Azure, GCP, OCI, Linode, or DigitalOcean . **Best for**: teams wanting managed MySQL with SSH access and all-inclusive pricing—accepting smaller ecosystem than hyperscalers.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[MySQL Server](https://github.com/mysql/mysql-server)**  
-
-  **The open-source relational database** beneath every managed service listed here—**12,434 GitHub stars**, 4,362 forks, C++ . **ACID-compliant**, widely deployed, with InnoDB storage engine, replication, and partitioning. **Best for**: teams wanting full control over their MySQL deployment—accepting operational ownership of backups, replication, patching, and monitoring.
-
-
-
-- **[Vitess](https://github.com/vitessio/vitess)**  
-
-  **Horizontal sharding for MySQL-compatible databases**—the engine behind PlanetScale . **Sharding model**: a keyspace can be sharded or unsharded; sharded keyspaces partition rows into databases of identical schema . **Horizontal sharding**: splitting or merging shards; **vertical sharding**: moving tables from an unsharded keyspace to a different keyspace . **Zero-downtime resharding**: copies, verifies, and keeps data up-to-date on new shards while existing shards serve live traffic—switchover occurs with **only a few seconds of read-only downtime** . **Best for**: teams needing MySQL-compatible horizontal scaling without a managed service—accepting Vitess operational complexity.
-
-
-
-- **[Percona Operator for MySQL](https://github.com/percona/percona-server-mysql-operator)**  
-
-  **Kubernetes operator for highly available MySQL clusters**—automates creation and management based on Percona Server for MySQL . **Group replication** with HAProxy or MySQL Router—**GA status** since version 1.0.0 . **Asynchronous replication** with Orchestrator and HAProxy—**tech preview** status, not recommended for production yet . **Features**: deploy clusters via Kubernetes Services, monitor with Percona Monitoring and Management, customize MySQL configuration, manage system user passwords . **Best for**: Kubernetes-native teams wanting automated MySQL HA—accepting group replication as the production-ready path.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **MySQL Community Edition** — The free, open-source version of MySQL Server—GPLv2 licensed. **Best for**: teams wanting MySQL without commercial licensing—accepting no Oracle Premier Support or Enterprise features.
-
-- **Percona Server for MySQL** — Open-source MySQL fork with additional performance and management features—the foundation for the Percona Operator . **Best for**: teams wanting MySQL compatibility with enhanced observability and backup tooling.
+- **[Percona Operator for MySQL (`percona/percona-server-mysql-operator`)](https://github.com/percona/percona-server-mysql-operator)** [![GitHub Repo stars](https://img.shields.io/github/stars/percona/percona-server-mysql-operator?style=social&color=white)](https://github.com/percona/percona-server-mysql-operator/stargazers)  
+  **Kubernetes operator for highly available MySQL clusters**—automates creation and management based on Percona Server for MySQL with GA group replication and HAProxy/MySQL Router. **Best for**: Kubernetes-native teams wanting automated MySQL HA with Percona tooling.
 
 
 
@@ -134,7 +99,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -152,7 +117,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -174,9 +139,20 @@ Star the repo if you find it useful!
 
 
 
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Managed-Mysql-Database&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Managed-Mysql-Database&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome-Managed-Mysql-Database**! 🙏 If you found this list helpful, please consider:
+
+- ⭐ **Starring** the repository
+- 🍴 **Forking** and contributing updates via Pull Requests
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
 ---
-
-
 
 **Made for database administrators, platform teams, and developers evaluating managed MySQL and self-hosted MySQL infrastructure.**  
 
